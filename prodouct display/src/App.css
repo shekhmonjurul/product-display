@@ -1,0 +1,122 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.card{
+  width: 500px;
+}
+
+.card p{
+  text-align: justify;
+}
+
+
+button {
+    margin: 20px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.active-tab {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+}
+
+
+
+/* DescriptionForm.css */
+/* DescriptionForm.css - Dark Theme & Centered */
+
+body {
+  background-color: #121212;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form div {
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input[type="text"],
+input[type="file"] {
+  width: 90%;
+  padding: 12px;
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  color: #eee;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="file"]:focus {
+  border-color: #00bfff;
+  outline: none;
+}
+
+label {
+  color: #ccc;
+  font-size: 16px;
+  margin: 0 10px 0 ;
+}
+
+input[type="radio"] {
+  margin: 0 0 0 0;
+  transform: scale(1.1);
+}
+
+
+
+button[type="submit"] {
+  width: 90%;
+  padding: 12px;
+  background-color: #00bfff;
+  color: #000;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #0099cc;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  form {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .radio-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+}
